@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>San Vicentino - Inicio</title>
+    <link rel="icon" type="image/png" href="{{ url_for('static', filename='img/logo.jpg') }}">
+    <link href="{{ url_for('static', filename='css/style.css') }}" rel="stylesheet">
+    <link href="{{ url_for('static', filename='css/output.css') }}" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Encabezado transparente y estático -->
+    <header>
+        <div class="header-container">
+            
+    <div class="logo">
+      <a href="#inicio">
+        <img src="static/img/logo.jpg" alt="Logo San Vicentino" class="logo-img">
+        <span>San Vicentino</span>
+      </a>
+    </div>
+            <nav>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#registrate">Registrate</a></li>
+
+                    <div class="cart-icon" id="header-cart-icon">
+                    🛒 <span class="cart-count">0</span>
+                    </div>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Sección principal -->
+    <section class="hero" id="inicio">
+        <h1>De todo para la familia</h1>
+        <p>Descubre nuestras ofertas!</p>
+        <a href="#ofertas" class="cta-button">Ver Ofertas</a>
+    </section>
+
+    <!-- Sección de ofertas -->
+    <section class="offers" id="ofertas">
+        <h2>Nuestras Ofertas</h2>
+        <div class="offer-cards">
+            <div class="offer-card">
+                <h3>Productos Frescos</h3>
+                <p>Los mejores productos frescos directamente del campo a tu mesa.</p>
+            </div>
+            <div class="offer-card">
+                <h3>Descuentos Especiales</h3>
+                <p>Aprovecha nuestros descuentos especiales para familias.</p>
+            </div>
+            <div class="offer-card">
+                <h3>Entrega a Domicilio</h3>
+                <p>Servicio de entrega a domicilio rápido y confiable.</p>
+            </div>
+            <div class="offer-card">
+                <h3>Calidad Garantizada</h3>
+                <p>Todos nuestros productos cuentan con garantía de calidad.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pie de página -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>San Vicentino</h3>
+                <p>Tu tienda de confianza para toda la familia.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Contacto</h3>
+                <p>ACEA Y VISTA ACERCA</p>
+                <p>Ttalo</p>
+                <p>Comunicate con nosotros</p>
+                <p>Por web cam</p>
+            </div>
+            <div class="footer-section">
+                <h3>Enlaces Rápidos</h3>
+                <p><a href="#inicio" style="color: white;">Inicio</a></p>
+                <p><a href="#nosotros" style="color: white;">Nosotros</a></p>
+                <p><a href="#registrate" style="color: white;">Registrate</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 San Vicentino. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+    <script src="/static/js/menu.js"></script>  
+</body>
+</html> 
